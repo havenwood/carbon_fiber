@@ -102,6 +102,7 @@ Requires Docker. The container runs native arm64 on Apple Silicon (not x86 emula
 | `libev` | `Libev::Scheduler` | `libev_scheduler` |
 | `ruby_test` | `RubyHarness::Vendor::RubyTestScheduler` | (vendored) |
 | `em_fiber` | `EventMachine::FiberScheduler` | `eventmachine` |
+| `uringmachine` | `UringMachine::FiberScheduler` | `uringmachine 1.0.1` (Linux only) |
 
 Primary comparison targets: `carbon`, `async`, `itsi`.
 

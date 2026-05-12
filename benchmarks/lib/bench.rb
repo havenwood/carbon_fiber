@@ -72,6 +72,14 @@ module Bench
       },
       constant: "Libev::Scheduler",
       ruby: "3.4"
+    },
+    "uringmachine" => {
+      gems: [["uringmachine", "1.0.1"]],
+      require_proc: lambda {
+        require "uringmachine/fiber_scheduler"
+        UringMachine::FiberScheduler.class_eval { alias run join }
+      },
+      constant: "UringMachine::FiberScheduler"
     }
   }.freeze
 
